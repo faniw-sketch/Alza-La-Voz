@@ -1,0 +1,396 @@
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Alza la Voz | Campaña contra el Abuso Infantil</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fdf8ff;
+      color: #2d034d;
+      line-height: 1.8;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    header {
+      text-align: center;
+      background: linear-gradient(135deg, #7b2cbf, #ff80ab);
+      color: white;
+      padding: 2rem 1rem 3rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header img.hero {
+      width: 100%;
+      max-height: 350px;
+      object-fit: cover;
+      border-bottom: 4px solid #ff80ab;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    header img.logo {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 90px;
+      border-radius: 50%;
+      border: 2px solid white;
+      box-shadow: 0 0 8px rgba(0,0,0,0.3);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      margin-top: 1.5rem;
+      animation: fadeInDown 1.5s ease-in-out;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      animation: fadeInUp 2s ease-in-out;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #a663cc;
+      padding: 0.8rem 0;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0.7rem 1rem;
+      font-weight: 600;
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffb6c1;
+      transform: scale(1.1);
+    }
+
+    section {
+      padding: 2.5rem 1rem;
+      max-width: 1100px;
+      margin: auto;
+      background-color: white;
+      border-radius: 20px;
+      box-shadow: 0 3px 20px rgba(0,0,0,0.1);
+      margin-top: 2.5rem;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    h2 {
+      color: #7b2cbf;
+      border-left: 6px solid #ff80ab;
+      padding-left: 10px;
+      margin-bottom: 1.2rem;
+      font-size: 1.8rem;
+    }
+
+    ul {
+      margin-left: 1.5rem;
+      line-height: 1.9;
+    }
+
+    .interactivo {
+      background: #fff1fa;
+      border-left: 5px solid #a663cc;
+      padding: 1rem 1.5rem;
+      border-radius: 10px;
+      margin-top: 1rem;
+      transition: transform 0.3s ease;
+    }
+
+    .interactivo:hover {
+      transform: translateY(-3px);
+    }
+
+    .ayuda {
+      background: #f3e5f5;
+      border-left: 6px solid #7b2cbf;
+      padding: 1.5rem;
+      border-radius: 10px;
+      line-height: 1.9;
+    }
+
+    footer {
+      background-color: #7b2cbf;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 3rem;
+    }
+
+    footer p {
+      margin: 0;
+      font-weight: 500;
+    }
+
+    .top-btn {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: #ff80ab;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      padding: 0.8rem 1rem;
+      cursor: pointer;
+      font-size: 1.2rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+    }
+
+    .top-btn:hover {
+      background: #a663cc;
+      transform: scale(1.1);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      header img.logo {
+        width: 70px;
+        top: 10px;
+        right: 10px;
+      }
+
+      nav {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      nav a {
+        margin: 0.5rem 0;
+        font-size: 1rem;
+      }
+
+      section {
+        padding: 1.5rem 1rem;
+        margin-top: 1.5rem;
+      }
+
+      h2 {
+        font-size: 1.5rem;
+      }
+
+      .interactivo, .ayuda {
+        padding: 1rem;
+        font-size: 0.95rem;
+      }
+
+      .top-btn {
+        bottom: 15px;
+        right: 15px;
+        padding: 0.6rem 0.8rem;
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://www.lacriminaldefenseattorney.com/cms/thumbnails/00/540x303/images/blog/shutterstock_2397026435.2501141531594.jpg" alt="Ilustración sobre abuso infantil" class="hero">
+    <img src="https://www.cbtis66.edu.mx/logo.svg" alt="Logo CBTis 66" class="logo">
+    <h1>ALZA LA VOZ</h1>
+    <p>Campaña educativa contra el abuso infantil</p>
+  </header>
+
+  <nav>
+    <a href="#quienes-somos">¿Quiénes somos?</a>
+    <a href="#que-es">¿Qué es el abuso infantil?</a>
+    <a href="#senales">Identifica las señales</a>
+    <a href="#ayuda">Vías de ayuda</a>
+  </nav>
+
+  <section id="quienes-somos">
+    <h2>¿Quiénes Somos?</h2>
+    <p>Somos un grupo de estudiantes comprometidos con la protección de la infancia. A través de esta campaña educativa, buscamos informar con respeto, sensibilidad y responsabilidad sobre el abuso infantil, sus consecuencias y las vías de ayuda disponibles.</p>
+
+    <div class="interactivo">
+      <h3>Nuestra misión</h3>
+      <ul>
+        <li>Concientizar a la comunidad sobre las distintas formas de abuso infantil.</li>
+        <li>Promover la detección temprana de señales de maltrato.</li>
+        <li>Difundir recursos legales y psicológicos disponibles en Veracruz.</li>
+        <li>Fomentar el respeto, la empatía y la acción responsable entre jóvenes y adultos.</li>
+      </ul>
+    </div>
+
+    <div class="interactivo">
+      <h3>¿Por qué lo hacemos?</h3>
+      <ul>
+        <li>Porque creemos que la infancia debe ser protegida en todo momento.</li>
+        <
+<section id="que-es">
+  <h2>¿Qué es el Abuso Infantil?</h2>
+  <p>El abuso infantil es cualquier acción u omisión que cause daño físico, emocional o psicológico a un menor de 18 años. Puede ser cometido por padres, cuidadores, maestros, entrenadores o incluso otros menores, y ocurre en contextos donde debería haber protección, como el hogar o la escuela. Según la Organización Mundial de la Salud, el abuso infantil incluye todo maltrato físico, emocional, sexual o negligencia que afecte la salud, el desarrollo o la dignidad del niño en una relación de responsabilidad, confianza o poder.</p>
+
+  <p>Los fiscales de California toman los casos de abuso infantil con gran gravedad, y la persecución de estos delitos es una de las principales prioridades de la Oficina del Fiscal del Distrito de Los Ángeles. A continuación, explicamos qué constituye abuso infantil según la ley de California, cómo identificarlo y qué pasos tomar si sospechas de abuso.</p>
+
+  <div class="interactivo">
+    <h3>Tipos de abuso infantil</h3>
+    <ul>
+      <li><b>Abuso Físico:</b> Castigos corporales que causan lesiones visibles o internas como moretones, quemaduras, cortes, fracturas o marcas de mordidas. También incluye causar dolor físico injustificable.</li>
+      <li><b>Abuso Sexual:</b> Cualquier forma de contacto sexual, penetración, coerción, exposición a actos sexuales o explotación de un menor para fines sexuales, incluyendo la producción de imágenes o videos.</li>
+      <li><b>Abuso Emocional:</b> Insultos, humillaciones, amenazas, ridiculización, privación de afecto o atención, y cualquier conducta que provoque daño psicológico, trastornos emocionales o cognitivos.</li>
+      <li><b>Negligencia:</b> Falta de atención a las necesidades básicas del niño como alimentación, refugio, atención médica o supervisión. Puede ser grave (desnutrición, abandono) o general (descuidos frecuentes).</li>
+    </ul>
+  </div>
+
+  <div class="interactivo">
+    <h3>Reconociendo las señales de abuso infantil</h3>
+    <ul>
+      <li>Lesiones inexplicables, moretones o quemaduras.</li>
+      <li>Cambios repentinos en el comportamiento o bajo rendimiento escolar.</li>
+      <li>Miedo a ciertas personas o lugares.</li>
+      <li>Autolesiones como cortarse.</li>
+      <li>Desnutrición, mala higiene o necesidades médicas no atendidas.</li>
+      <li>Conocimientos o comportamientos sexuales inapropiados para la edad.</li>
+      <li>Aislamiento, depresión o ansiedad excesiva.</li>
+      <li>Ausencias escolares crónicas.</li>
+      <li>Problemas alimenticios o abuso de sustancias.</li>
+      <li>Conductas sexualizadas o retraimiento extremo.</li>
+    </ul>
+  </div>
+
+  <div class="interactivo">
+    <h3>Sospechosos comunes en casos de abuso infantil</h3>
+    <ul>
+      <li><b>Padres o Tutores:</b> Principalmente en casos de negligencia o abuso físico.</li>
+      <li><b>Padrastros o Parejas:</b> En dinámicas de familias reconstituidas.</li>
+      <li><b>Familiares Extendidos:</b> Tíos, tías o abuelos, especialmente en abuso sexual.</li>
+      <li><b>Cuidadores:</b> Niñeras, personal de guarderías o cuidadores temporales.</li>
+      <li><b>Figuras de Autoridad:</b> Maestros, entrenadores, mentores o líderes religiosos.</li>
+      <li><b>Pares o Niños:</b> Hermanos mayores o compañeros en casos de bullying o abuso.</li>
+      <li><b>Vecinos o Amigos:</b> Adultos cercanos a la familia.</li>
+      <li><b>Personal Institucional:</b> Empleados de escuelas, albergues o programas juveniles.</li>
+      <li><b>Extraños:</b> En casos de secuestro, tráfico o explotación infantil.</li>
+    </ul>
+  </div>
+
+  <div class="ayuda">
+    <h3>Reportar y prevenir el abuso infantil</h3>
+    <p>Si sospechas que un niño está siendo abusado, es esencial actuar de inmediato. En California, ciertos profesionales como maestros, médicos y trabajadores sociales son reportadores obligatorios. Sin embargo, cualquier persona puede y debe reportar sospechas para proteger al menor.</p>
+    <ul>
+      <li><strong>DIF Estatal Veracruz</strong><br>
+        Denuncia anónima y confidencial de maltrato infantil.<br>
+        <a href="https://www.difver.gob.mx/denuncias-maltrato/" target="_blank">Formulario de denuncia del DIF Veracruz</a>
+      </li><br>
+      <li><strong>Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes</strong><br>
+        Atención especializada para proteger a menores en riesgo.<br>
+        📍 Dirección: Km 1.5 Carretera Xalapa - Coatepec, Col. Benito Juárez, C.P. 91071<br>
+        📞 Teléfonos: 22 88 42 37 00 / 22 88 42 37 01<br>
+         <a href="https://denuncia.org/institucion/procuraduria-estatal-de-proteccion-de-ninas-ninos-y-adolescentes/" target="_blank">Más información en denuncia.org</a>
+      </li><br>
+      <li><strong>Emergencias:</strong><br>
+        📞 Llama al <strong>911</strong> para atención inmediata en casos de peligro o urgencia.
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Educativo | Abuso Infantil</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fdf8ff;
+      color: #2d034d;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    header {
+      background: linear-gradient(135deg, #7b2cbf, #ff80ab);
+      color: white;
+      padding: 2rem 1rem;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    video {
+      width: 90%;
+      max-width: 800px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+
+      video {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ALZA LA VOZ</h1>
+    <p>Campaña educativa contra el abuso infantil</p>
+  </header>
+
+  <main>
+    <h2>🎥 Video educativo sobre el abuso infantil</h2>
+    <video controls>
+      <source src="nnnnnnddd.mp4" type="video/mp4">
+      Tu navegador no soporta la reproducción de video.
+    </video>
+  </main>
+
+</body>
+</html>
